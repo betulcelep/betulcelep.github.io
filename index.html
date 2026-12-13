@@ -671,6 +671,16 @@
 
         <div class="portfolio-grid">
           <article class="card portfolio-card">
+            <span class="status">Regression · Classification · Deep learning</span>
+            <h3>Concrete Compressive Strength Prediction</h3>
+            <time class="project-date" datetime="2026-12-13">Uploaded 13 December 2026</time>
+            <p>
+              Predicts the compressive strength of 1,005 laboratory-tested concrete mixes from their ingredients and curing age, both as a value in MPa and as one of four strength classes. Twenty-two regressors, ten classifiers and Keras neural networks are compared. CatBoost explains 96% of the variance in strength (average error 2.5 MPa, down from 8.3 MPa for linear regression), and Gradient Boosting gives the best class predictions (macro F1 0.80), with errors only between neighbouring classes.
+            </p>
+            <a href="https://github.com/betulcelep/concrete-compressive-strength" target="_blank" rel="noopener noreferrer">View project on GitHub →</a>
+          </article>
+
+          <article class="card portfolio-card">
             <span class="status">Regression · Classification · NLP · Deep learning</span>
             <h3>OkCupid Profiles: Predicting Age and Generation</h3>
             <time class="project-date" datetime="2026-10-23">Uploaded 23 October 2026</time>
@@ -678,16 +688,6 @@
               Asks whether 9,506 OkCupid dating profiles reveal their owners' age and generation. Structured answers and TF-IDF features from the free-text essays feed regularised linear models, tree ensembles and Keras neural networks, with sensitive attributes deliberately excluded. The neural networks perform best (age RMSE 6.0 years, generation macro F1 0.65), and essay text alone predicts age better than all multiple-choice fields combined.
             </p>
             <a href="https://github.com/betulcelep/okcupid-profiles-age-prediction" target="_blank" rel="noopener noreferrer">View project on GitHub →</a>
-          </article>
-
-          <article class="card portfolio-card">
-            <span class="status">Classification · Credit risk</span>
-            <h3>Loan Default Prediction</h3>
-            <time class="project-date" datetime="2026-10-02">Uploaded 2 October 2026</time>
-            <p>
-              End-to-end credit-risk model on 257,000 loan records: deduplication, detection and removal of two target-leakage sources, ratio features (loan-to-income, debt-to-income, credit utilisation) and a comparison of seven classifiers. Logistic Regression is recommended for transparency (ROC AUC 0.70); at a 0.5 threshold it cuts the default rate among approved loans from 27.4% to 17.6%.
-            </p>
-            <a href="https://github.com/betulcelep/bank-loan-default-prediction" target="_blank" rel="noopener noreferrer">View project on GitHub →</a>
           </article>
 
           <article class="card portfolio-card">
